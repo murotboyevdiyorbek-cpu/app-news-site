@@ -1,0 +1,11 @@
+
+###
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "test",
+  "username": "test",
+  "password": "1234",
+  "prePassword": "1234"
+}
